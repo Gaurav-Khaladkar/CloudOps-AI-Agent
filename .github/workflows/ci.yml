@@ -27,7 +27,7 @@ jobs:
 
       - name: Run Unit & Integration Tests
         run: |
-          pytest tests/ -v --junitxml=test-results.xml
+          python -m pytest tests/ -v --junitxml=test-results.xml
 
       - name: Run SRE & RCA Evaluation Benchmarks
         run: |

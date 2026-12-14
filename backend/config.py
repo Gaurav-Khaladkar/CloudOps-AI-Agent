@@ -13,6 +13,6 @@ class Settings(BaseModel):
     AUTO_APPROVE_LOW_RISK: bool = False
     MAX_ALLOWABLE_RISK_SCORE: int = 50
     PORT: int = int(os.getenv("PORT", 8000))
-    HOST: str = "0.0.0.0"
+    HOST: str = os.getenv("HOST", "127.0.0.1")
 
 settings = Settings()
